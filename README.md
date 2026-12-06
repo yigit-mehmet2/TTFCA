@@ -30,5 +30,5 @@ Me **VERY LOVE** open source.
 ### Install TTFCA 
 (Install Termux instead. I think termux better)
 
-Go to: <a href="https://github.com/yigit-mehmet2/releases/tag-1.0.0/">TTFCA APK</a>
+Go to: <a href="https://github.com/yigit-mehmet2/TTFCA/releases/download/v1.0.0/ttfca-1.0.0-arm64-v8a-debug.apk">TTFCA APK</a>
 Press .apk file
