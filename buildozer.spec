@@ -13,6 +13,7 @@ android.api = 33
 android.minapi = 21
 android.ndk = 25b
 android.archs = arm64-v8a
+source.main_file = main.py
 
 [buildozer]
 log_level = 2
